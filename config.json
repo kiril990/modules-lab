@@ -1,0 +1,9 @@
+{
+  "input_file": "input.txt",
+  "dest_lang": "en",
+  "module": "gtrans4",
+  "output": "screen",
+  "max_chars": 650,
+  "max_words": 120,
+  "max_sentences": 6
+}

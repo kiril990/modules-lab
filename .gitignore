@@ -1,0 +1,20 @@
+# virtual environments
+Hohiia_Kiril/
+*.venv/
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# output files
+languages_*.txt
+*_en.txt
+*_de.txt
